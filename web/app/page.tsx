@@ -24,7 +24,7 @@ export default function Home({ searchParams }: { searchParams: Promise<{ usernam
 
       {isFinished && githubProfile && <GithubProfile profile={githubProfile} />}
 
-      {isFinished && !githubProfile && <NoFoundGithubProfile />}
+      {!isLoading && !githubProfile && <NoFoundGithubProfile />}
     </main>
   );
 }
