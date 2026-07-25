@@ -1,0 +1,7 @@
+{
+  "packages": [
+    "nodejs@24",
+    "pnpm@10"
+  ]
+}
+
